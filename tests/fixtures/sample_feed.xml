@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <entry>
+    <id>http://arxiv.org/abs/2612.00001v1</id>
+    <published>2026-12-14T10:00:00Z</published>
+    <title>Routed LoRA Adapters for
+      Text-to-SQL</title>
+    <summary>We study parameter-efficient fine-tuning for text-to-SQL with a cascade.</summary>
+    <author><name>A. One</name></author>
+    <author><name>B. Two</name></author>
+    <category term="cs.CL"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00002v1</id>
+    <published>2026-12-14T09:00:00Z</published>
+    <title>A Survey of Graph Neural Networks</title>
+    <summary>Graphs everywhere, with a little fine-tuning.</summary>
+    <author><name>C. Three</name></author>
+    <category term="cs.LG"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.00003v1</id>
+    <published>2026-11-01T09:00:00Z</published>
+    <title>Old LoRA Paper</title>
+    <summary>LoRA again.</summary>
+    <author><name>D. Four</name></author>
+    <category term="cs.LG"/>
+  </entry>
+</feed>
