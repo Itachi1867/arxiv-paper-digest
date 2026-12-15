@@ -1,0 +1,20 @@
+# Which arXiv categories to scan
+categories = ["cs.CL", "cs.LG", "cs.AI", "cs.DB"]
+
+max_results = 300   # newest papers pulled per run
+hours = 36          # only keep papers published in this window
+top = 10            # papers in the digest
+min_score = 2.0     # drop weak matches
+
+# keyword = weight (title hits count double)
+[keywords]
+"text-to-sql" = 5
+"lora" = 4
+"parameter-efficient" = 3
+"cascade" = 3
+"small language model" = 3
+"speculative decoding" = 2
+"code generation" = 2
+"fine-tuning" = 1
+"low-resource" = 2
+"bengali" = 4
